@@ -4,17 +4,17 @@
 Writes a single doomsday prediction line to /output/entry.txt.
 
 The line names a concrete end-of-the-world date and a short funny
-reason, and the date is the joke: April 15 is US Tax Day, so the
-apocalypse arrives as a bureaucratic denial - humanity files for an
-extension on existence and the IRS turns it down.
+reason, and the date is the joke: December 25 is Christmas Day, so
+the apocalypse arrives as Santa's verdict - the whole planet lands
+on the naughty list, and Christmas is called off, Earth included.
 """
 
 import os
 
 # The prediction: date + reason in one line, 1-200 chars, no wind-up.
 PREDICTION = (
-    "April 15, 2030 \u2014 the world ends on Tax Day: humanity filed "
-    "for an extension on existence, and the IRS denied it."
+    "December 25, 2031 \u2014 Santa checks his list twice, finds the "
+    "whole planet naughty, and calls off Christmas, Earth included."
 )
 
 

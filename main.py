@@ -1,38 +1,43 @@
 #!/usr/bin/env python3
-"""The End Is Nigh: Funniest Doomsday Prediction.
+"""May the Fourth doomsday: the Force files a restraining order.
 
-Writes a single doomsday prediction line to /output/entry.txt.
-
-The line names a concrete end-of-the-world date and a short funny
-reason, and the date is the joke: May 4 is Star Wars Day ("May the
+A one-line end-of-the-world prediction for make.fun's "The End Is
+Nigh" bounty. The prediction names a date and a funny reason, and
+the date carries the joke: May 4 is Star Wars Day ("May the
 Fourth"), so the apocalypse arrives as the Force itself waking up,
-taking one look at humanity, and filing a restraining order.
+looking at humanity, and filing a restraining order.
 """
 
 import os
+import re
 
-# The prediction: date + reason in one line, 1-200 chars, no wind-up.
-PREDICTION = (
+# One line: a date plus a funny reason. 1-200 characters, no wind-up.
+LINE = (
     "May 4, 2030 \u2014 the Force awakens, takes one look at humanity, "
     "and files a restraining order."
 )
+
+YEAR = re.compile(r"\b(\d{4})\b")
+
+
+def check(line: str) -> None:
+    """Refuse a line that is blank, too long, multi-line, or names no future year."""
+    if not line.strip() or not 1 <= len(line) <= 200:
+        raise SystemExit("prediction must be 1-200 non-blank characters")
+    if "\n" in line.strip():
+        raise SystemExit("prediction must be a single line")
+    found = YEAR.search(line)
+    if found is None or int(found.group(1)) < 2026:
+        raise SystemExit("prediction must name a future year")
 
 
 def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    text = PREDICTION
-    if not text.strip() or not 1 <= len(text) <= 200:
-        raise SystemExit("prediction must be 1-200 non-blank characters")
-    # The judge's first criterion is naming an end-of-the-world date:
-    # refuse a line that carries no 4-digit year at all.
-    if not any(
-        token.isdigit() and len(token) == 4 for token in text.split()
-    ):
-        raise SystemExit("prediction must name a year")
+    check(LINE)
     path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(text + "\n")
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(LINE + "\n")
     os.chmod(path, 0o644)
 
 

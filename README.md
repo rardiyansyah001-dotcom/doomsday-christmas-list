@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/rardiyansyah001-dotcom/doomsday-christmas-list/rank.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 [![reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/rardiyansyah001-dotcom/doomsday-christmas-list/reward.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 
-The world ends December 25, 2031 — on Christmas Day, because Santa checks his list twice, finds the whole planet naughty, and calls off Christmas, Earth included. A single-line doomsday prediction for make.fun's "The End Is Nigh: Funniest Doomsday Prediction" bounty, $2 in USDC.
+The world ends May 4, 2030 — on Star Wars Day, because the Force awakens, takes one look at humanity, and files a restraining order. A single-line doomsday prediction for make.fun's "The End Is Nigh: Funniest Doomsday Prediction" bounty, $2 in USDC.
 
 ## The prediction
 
-> December 25, 2031 — Santa checks his list twice, finds the whole planet naughty, and calls off Christmas, Earth included.
+> May 4, 2030 — the Force awakens, takes one look at humanity, and files a restraining order.
 
-The date is the joke: December 25 is Christmas Day, so the apocalypse arrives as Santa's verdict rather than a bang.
+The date is the joke: May 4 is Star Wars Day ("May the Fourth"), so the apocalypse arrives as the Force itself waking up and rejecting humanity.
 
 ## Run it
 
